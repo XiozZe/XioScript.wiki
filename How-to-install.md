@@ -8,7 +8,7 @@ To be able to install a userscript, we need an add-on for the browser. Every bro
 
 Firefox has the Greasemonkey add-on. Add it [[here|https://addons.mozilla.org/nl/firefox/addon/greasemonkey/]], install and restart your browser.
 
-For chrome, install your add-on [[here|https://tampermonkey.net/]].
+For chrome, install your add-on [[here|https://tampermonkey.net/]]. 
 
 ## Adding XioScript
 
