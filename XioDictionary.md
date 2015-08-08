@@ -1,6 +1,6 @@
 # XioDictionary
 
-Here you can look up the meanings of words relation to the XioScript
+Here you can look up the meanings of words related to the XioScript
 
 ### Developer Mode
 
