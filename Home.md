@@ -8,7 +8,7 @@ XioScript is an userscript for the economic simulation game [[Virtonomics|http:/
 
 * If you want to know how to use and update XioScript check the [[basic usage|Using XioScript]] page.
 
-* For advanced users, there is also an option to create [[your own XioFunctions|Create XioFunctions]].
+* For advanced users, there is also an option to create [[your own XioFunctions|Creating XioFunctions]].
 
 * If you come across difficult terms relating to XioScript, go to the [[XioDictionary|XioDictionary]] too look them up.
 
