@@ -1,6 +1,6 @@
 # How to use
 
-A new button has appeared on the main page of your company, called "XioFunctions". Pressing it will do two things: first it shows the XioFunctions menu with buttons to activate a [[XioFunction|XioDictionary]](XioFunction), and second it enables you to select subdivisions from your unit list.
+A new button has appeared on the main page of your company, called "XioFunctions". Pressing it will do two things: first it shows the XioFunctions menu with buttons to activate a [[XioFunction|XioDictionary#Using-a-XioFunction]], and second it enables you to select subdivisions from your unit list.
 
 ## Using a XioFunction
 
@@ -11,5 +11,3 @@ Then, press the button in the XioFunction menu of the XioFunction you want to us
 There is a possibility to create functions without the need of selecting subdivisions. These do their selecting themselves by using the name or type of the subdivisions, or are not related to subdivisions.
 
 ## Adding and removing XioFunctions
-
-[Using-a-XioFunction](#Using-a-XioFunction)
