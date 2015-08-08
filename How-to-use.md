@@ -1,6 +1,6 @@
 # How to use
 
-A new button has appeared on the main page of your company, called "XioFunctions". Pressing it will do two things: first it shows the XioFunctions menu with buttons to activate a [[XioFunction|XioDictionary](XioFunction)], and second it enables you to select subdivisions from your unit list.
+A new button has appeared on the main page of your company, called "XioFunctions". Pressing it will do two things: first it shows the XioFunctions menu with buttons to activate a [[XioFunction|XioDictionary(XioFunction)]], and second it enables you to select subdivisions from your unit list.
 
 ## Using a XioFunction
 
