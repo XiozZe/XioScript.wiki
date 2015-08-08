@@ -43,7 +43,7 @@ xcGet(name, url)
 
 xcGet will retrieve data about the page of the url from the server. Then it will save the variables specified by the map, for that see the "Show Map" button on the page of the url. Argument name will determine under which name the data will be saved. xvar[name] is always an array, even if only one url is called:
 
-    xcGet("storeGet", url)
+    xcGet("storeGet", url);
 
 This xcGet will save the data of the page in xvar.storeGet[0]. A possible variable location on the page would be xvar.storeGet[0].variable[2]. xvar.storeGet[0].variable is always an array, even if there was only one on the page.
 
@@ -52,7 +52,9 @@ This xcGet will save the data of the page in xvar.storeGet[0]. A possible variab
 xcPost: function
 xcPost(name, get, inputs, save)
 
-xcPost will send data to the server. It does not save anything under the name argument like xcGet does, but it is used in the console.log to keep you up to date. The get argument is meant for the name of the xcGet function of the page it has to send, so it can get the url and the document html from there. For the inputs you will have to fill in an array with inputs, with each element an array of two elements, the first one the name of the input and the second one the replacement, also an array. It looks like this: \[[input1, replacement1], [input2, replacement2], [input3, replacement3], ...\], with replacement3 an array with the same length as there are inputs. Argument save is the name of the submit button, check the "Show Map" button for that.
+xcPost will send data to the server. It does not save anything under the name argument like xcGet does, but it is used in the console.log to keep you up to date. The get argument is meant for the name of the xcGet function of the page it has to send, so it can get the url and the document html from there. For the inputs you will have to fill in an array with inputs, with each element an array of two elements, the first one the name of the input and the second one the replacement, also an array. It looks like this: \[[input1, replacement1], [input2, replacement2], [input3, replacement3], ...\], with replacement3 an array with the same length as there are inputs. Argument save is the name of the submit button, check the "Show Map" button for that. An example for a trade hall page of a store would be:
+
+    xcPost("tradePost", xvar.tradeGet[3], [["priceSale", [25, 15, 10, 20]]], "setprice");
 
 ### xcList
 
