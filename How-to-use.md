@@ -11,3 +11,5 @@ Then, press the button in the XioFunction menu of the XioFunction you want to us
 There is a possibility to create functions without the need of selecting subdivisions. These do their selecting themselves by using the name or type of the subdivisions, or are not related to subdivisions.
 
 ## Adding and removing XioFunctions
+
+[Using-a-XioFunction](#Using-a-XioFunction)
