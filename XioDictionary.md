@@ -24,6 +24,10 @@ The XioFunctionsMenu is the menu on the unit list that shows itself when you pre
 
 The XSCF (XioScriptCoreFunctions) is the script that manages the core mechanics behind the XioFunctions. It also contains the foundation of the XioFunctionsMenu. 
 
+### XSCL
+
+The XSCL (XioScriptCodeLibrary) is a map on this github that contains scripts with XioFunctions.
+
 ### XSML
 
 The XSML (XioScriptMapLibrary) is the script the contains all the data about extracting values from the Virtonomics pages. For every value of every page, the name, the html-path, the editing tools and some other useful data is saved. The Show Map-button essentially shows the data saved in the XSML script.
