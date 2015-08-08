@@ -30,4 +30,6 @@ The XSML (XioScriptMapLibrary) is the script the contains all the data about ext
 
 ### XSUS
 
-The XSUS (XioScript UserScript) is the userscript you have installed in your browser. It has the links to all required libraries for the XioScript to function. You can also switch to [[developer|XioDictionary#Developer-mode]] here.
+The XSUS (XioScript UserScript) is the userscript you have installed in your browser. It has the links to all required libraries for the XioScript to function. You can also switch to Developer Mode here by setting the developer variable to true or false.
+
+    var developer = false;
