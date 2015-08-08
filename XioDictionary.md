@@ -14,7 +14,7 @@ Every subdivision in Virtonomics has a certain type. This type is defined by the
 
 ### XioFunction
 
-A XioFunction is a small function that is able to collect data, change values, etc. Every XioFunction has it's own button in the [[XioFunctionsMenu|XioDictionary#XioFunctionsMenu]]. All XioFunctions work independent from each other, but they all need the [[XSCF|XioDictionary#XSCF]] and the [[XSML|XioDictionary#XSML]].
+A XioFunction is a small function that is able to collect data, change values, etc. Every XioFunction has it's own button in the [[XioFunctionsMenu|XioDictionary#XioFunctionsMenu]]. All XioFunctions work independent from each other, but they all need the [XSCF](#XSCF)[[XSCF|XioDictionary#XSCF]] and the [[XSML|XioDictionary#XSML]].
 
 ### XioFunctionsMenu
 
