@@ -61,3 +61,11 @@ The first thing we want our XioFunction to do is to read the unit list page to s
             
         }
     });
+
+We have also added a console.log() just so we can find it back later in the console.log (F12). If we would run this function, it will go through all selected subdivision and filter out the ones that do not have a subType "workshop". xcMain saves the ids of these functions in an array.
+
+Where does he save them? In the "xvar" variable. The "xvar" variable is the variable where all data relating to the XioFunctions are saved. xcMain saves the list of ids under "xvar.main.xcId". With these ids, we can make urls: an example url would be "http://virtonomics.com/mary/main/unit/view/3865840/supply". Fortunately, our XioScript only needs "/mary/main/unit/view/3865840/supply", as you are not leaving Virtonomics anyway. So be able to get the data from all the different pages, we need to create a url for every page. If we look at the supply page of different subdivisions, we see that are all the same, except for the ids we have just saved! So we just need to know the name of the realm and the id and we can create the url. Good thing is, that we can always find the realm name under xvar.realm. It is already saved for you for these situations. All together, the link for the first selected subdivision will look like this:
+
+    var link = xvar.realm + "/main/unit/view/"+ xvar.main.xcId[0] + "/supply";
+
+When we have the links, we can immi
