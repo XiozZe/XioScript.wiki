@@ -12,7 +12,7 @@ For chrome, install your add-on [[here|https://tampermonkey.net/]].
 
 ## Adding XioScript
 
-To install XioScript, go to the [[XSUS.user.js||https://github.com/XiozZe/XioScript/blob/master/XSUS.user.js]] of this github, and press on "Raw". Your add-on will ask to install the script. 
+To install XioScript, go to the [[XSUS.user.js|https://github.com/XiozZe/XioScript/blob/master/XSUS.user.js]] of this github, and press on "Raw". Your add-on will ask to install the script. 
 
 Now, check your virtonomics unit list for the "XioFunctions" button! 
 
