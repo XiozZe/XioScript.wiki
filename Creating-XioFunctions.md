@@ -150,3 +150,7 @@ Of course we also have a way to do that. First we cut the script in pieces, and 
 
         }
     });
+
+## Finishing touch
+
+Good and well that you have been able to create your own XioFunction, but isn't it a bit greedy not to share them? Create a GitHub account, and [[pull a request|https://help.github.com/articles/using-pull-requests/]] with your new XioFunction! Then I can add them to the library so everyone can find them.
