@@ -4,17 +4,17 @@ This page will explain how to make your new gadget fully operational.
 
 ## Userscript Add-on
 
-To be able to install a userscript, we need an add-on for the browser. Every browser works differently, that's why there are different add-ons. 
+To be able to install a userscript, we need an add-on for the browser. Every browser works differently, so that's why there are different add-ons. 
 
-Firefox has the Greasemonkey add-on. Add it [[here|https://addons.mozilla.org/nl/firefox/addon/greasemonkey/]], install and restart your browser.
+Firefox has the Greasemonkey add-on. Add it [[here|https://addons.mozilla.org/nl/firefox/addon/greasemonkey/]], install it and restart your browser.
 
 For chrome, install your add-on [[here|https://tampermonkey.net/]]. 
 
 ## Adding XioScript
 
-To install XioScript, go to the [[XSUS.user.js of this github|https://github.com/XiozZe/XioScript/blob/master/XSUS.user.js]], and press on "Raw". Your add-on will ask to install the script. 
+To install XioScript, go to the [[XSUS.user.js||https://github.com/XiozZe/XioScript/blob/master/XSUS.user.js]] of this github, and press on "Raw". Your add-on will ask to install the script. 
 
-Now, check your virtonomics unit list for the "XioFunctions" button!
+Now, check your virtonomics unit list for the "XioFunctions" button! 
 
 
 
