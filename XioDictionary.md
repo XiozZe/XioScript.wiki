@@ -4,7 +4,7 @@ Here you can look up the meanings of words relation to the XioScript
 
 ### Developer Mode
 
-When you are not in developer mode, you can only access the [["XioFunctions"|XioDictionary#XioFunction]]-button. When developer mode is on, you also have [["Show Map"|XioDictionary#Show-Map]]-buttons spread out over the place. Change to developer mode by editing the [[XSUS.user.js|XioDictionary#XSUS]].
+When you are not in developer mode, you can only access the "XioFunctions"-button. When developer mode is on, you also have "Show Map"-buttons spread out over the place. Change to developer mode by editing the XSUS.user.js.
 
 ### Subdivision Type
 
@@ -14,15 +14,15 @@ Every subdivision in Virtonomics has a certain type. This type is defined by the
 
 ### XioFunction
 
-A XioFunction is a small function that is able to collect data, change values, etc. Every XioFunction has it's own button in the [[XioFunctionsMenu|XioDictionary#XioFunctionsMenu]]. All XioFunctions work independent from each other, but they all need the [XSCF](#XSCF)[[XSCF|XioDictionary#XSCF]] and the [[XSML|XioDictionary#XSML]].
+A XioFunction is a small function that is able to collect data, change values, etc. Every XioFunction has it's own button in the XioFunctionsMenu. All XioFunctions work independent from each other, but they all need the XSCF and the XSML.
 
 ### XioFunctionsMenu
 
-The XioFunctionsMenu is the menu on the unit list that shows itself when you press the [["XioFunctions"|XioDictionary#XioFunction]]-button. You can close it again by pressing the X in the top right corner. 
+The XioFunctionsMenu is the menu on the unit list that shows itself when you press the "XioFunctions"-button. You can close it again by pressing the X in the top right corner. 
 
 ### XSCF
 
-The XSCF (XioScriptCoreFunctions) is the script that manages the core mechanics behind the [[XioFunctions|XioDictionary#XioFunction]]. It also contains the foundation of the [[XioFunctionsMenu|XioDictionary#XioFunctionsMenu]]. 
+The XSCF (XioScriptCoreFunctions) is the script that manages the core mechanics behind the XioFunctions. It also contains the foundation of the XioFunctionsMenu. 
 
 ### XSML
 
