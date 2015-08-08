@@ -28,22 +28,22 @@ If XioScript knows all this, then our function will be simple: we give XioScript
 
 We begin with a standard, empty XioFunction: 
 
-XSCL.push({
-    row: "",
-    name: "",
-    description: "",
-    code: function(){
-		
-    }
-});
+    XSCL.push({
+        row: "",
+        name: "",
+        description: "",
+        code: function(){
+    		
+        }
+    });
 
 This is how every XioFunction starts. The "row" is the row wherein your XioFunction will be added. In this case we are create a function to set the supply of factories, so we call the row "Production". The "name" is the text displayed on the button within the XioFunctionMenu. "Required Supply" will do. The description is the text in the tooltip if you hover your mouse over the button. Let's change it in what we are trying to do. The script now looks like: 
 
-XSCL.push({
-    row: "Production",
-    name: "Required Supply",
-    description: "For the selected subdivisions on the main page, set the supply equal to the amount they require.",
-    code: function(){
+    XSCL.push({
+        row: "Production",
+        name: "Required Supply",
+        description: "For the selected subdivisions on the main page, set the supply equal to the amount they require.",
+        code: function(){
 		
-    }
-});
+        }
+    });
