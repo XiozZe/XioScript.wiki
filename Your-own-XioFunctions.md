@@ -47,3 +47,17 @@ This is how every XioFunction starts. The "row" is the row wherein your XioFunct
 		
         }
     });
+
+The first thing we want our XioFunction to do is to read the unit list page to see which subdivisions are selected. We use the pre-made "xcMain()" function for that. This function accepts two arguments. The first argument is an array of subdivision types. Open the unit list, press "Show Map", and search in the table for the name of your pastry. We see that the "subType" (subdivision type) of our pastry "workshop" is. So we want our function to run with workshops. We fill in "xcMain(["workshop"]);":
+
+    XSCL.push({
+        row: "Production",
+        name: "Required Supply",
+        description: "For the selected subdivisions on the main page, set the supply equal to the amount they require.",
+        code: function(){
+            
+            console.log("Required Supply is running!");
+            xcMain(["workshop"]);
+            
+        }
+    });
