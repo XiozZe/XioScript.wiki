@@ -40,6 +40,7 @@ Only if the subName does not contain "NoXio", it will save the id in xvar.main.x
 ### xcGet
 
 xcGet: function
+
 xcGet(name, url)
 
 xcGet will retrieve data about the page of the url from the server. Then it will save the variables specified by the map, for that see the "Show Map" button on the page of the url. Argument name will determine under which name the data will be saved. xvar[name] is always an array, even if only one url is called:
