@@ -1,6 +1,10 @@
 # How to use
 
-A new button has appeared on the main page of your company, called "XioFunctions". Pressing it will do two things: first it shows the XioFunctionsMenu with buttons to activate a XioFunction, and second it enables you to select subdivisions from your unit list.
+A new button has appeared on the main page of your company, called "XioFunctions". Pressing it will do two things: first it shows the XioFunctionsMenu with buttons to activate a XioFunction or a XioExtension, and second it enables you to select subdivisions from your unit list.
+
+## Using a XioExtension
+
+The button in the XioFunctionsMenu is a toggle button: when the button is bright white, the XioExtension is off, and when it is grey, it is off. XioExtensions are functions that fire automatically when you visit specified pages. The data in the local storage of the browser will track which XioExtensions are on and which are off.
 
 ## Using a XioFunction
 
@@ -12,9 +16,9 @@ To know what a XioFunction actually does, hover your mouse over the XioFunction 
 
 There is a possibility to create functions without the need of selecting subdivisions. These do their selecting themselves by using the name or type of the subdivisions, or are not related to subdivisions.
 
-## Adding and removing XioFunctions
+## Adding and removing XioFunctions and XioExtensions
 
-To add and remove XioFunctions, you will have to edit your installed XSUS.user.js script. For information on how to edit your installed userscripts, see the guides for your respective userscript add-on.
+To add and remove XioFunctions or XioExtensions, you will have to edit your installed XSUS.user.js script. For information on how to edit your installed userscripts, see the guides for your respective userscript add-on.
 
 Your XSUS.user.js has a lot of require lines like this:
 
@@ -25,4 +29,6 @@ This line leads to a XioFunction, because we can see that the link refers to the
 Adding a XioFunction is just as easy. Browse the [[XSCL map|https://github.com/XiozZe/XioScript/tree/master/XSCL]], and select a XioFunction you want to know about. You will be directed to the page where you can see the source code. The description, that also will be shown as tooltip in the XioFunctionsMenu, will be on the fourth line. It's a bit difficult to read that way though, so copy the line and put it in your favorite text editor.
 
 When you have decide to try the function out, press on "Raw". Copy the url and put in your XSUS.user.js. Add "// @require " and that should do the trick. Just to be sure, check if the line looks exactly the same as the others, save the name of script.
+
+Installing a XioExtension works the same way. They are saved in the map [[XSEL map|https://github.com/XiozZe/XioScript/tree/master/XSEL]]
 
