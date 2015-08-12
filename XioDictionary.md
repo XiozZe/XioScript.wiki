@@ -16,7 +16,11 @@ A XioFunction is a small function that is able to collect data, change values, e
 
 ### XioFunctionsMenu
 
-The XioFunctionsMenu is the menu on the unit list that shows itself when you press the "XioFunctions"-button. You can close it again by pressing the X in the top right corner. 
+The XioFunctionsMenu is the menu on the unit list that shows itself when you press the "XioFunctions"-button. You can close it again by pressing the X in the top right corner. It contains XioExtensions and XioFunctions.
+
+### XioFunction
+
+A XioExtension is a small function that is able to do the same as a XioFunction. The biggest difference is that a XioExtension automatically fires itself when you browse to the pages specified in the script. You can toggle a XioExtension on and off in the XioFunctionsMenu
 
 ### XSCF
 
