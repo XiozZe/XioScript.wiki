@@ -26,6 +26,10 @@ The XSCF (XioScriptCoreFunctions) is the script that manages the core mechanics 
 
 The XSCL (XioScriptCodeLibrary) is a map on this github that contains scripts with XioFunctions.
 
+### XSEL
+
+The XSEL (XioScriptExtensionLibrary) is a map on this github that contains scripts with XioExtensions.
+
 ### XSML
 
 The XSML (XioScriptMapLibrary) is the script the contains all the data about extracting values from the Virtonomics pages. For every value of every page, the name, the html-path, the editing tools and some other useful data is saved. The Show Map-button essentially shows the data saved in the XSML script.
