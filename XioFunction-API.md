@@ -25,7 +25,7 @@ xlist is an array with pieces of function to be processed by xcList(). It starts
 
 xcMain: function
 
-xcMain(typeArray, filter)
+    xcMain(typeArray, filter);
 
 xcMain does the same thing xcGet does but then with the unit list page. It also uses data directly from the open page, and not making a call to the server. That's way xcMain does not have to be in the xlist. All data is stored in xvar.main.
 
@@ -41,7 +41,7 @@ Only if the subName does not contain "NoXio", it will save the id in xvar.main.x
 
 xcGet: function
 
-xcGet(name, url)
+    xcGet(name, url);
 
 xcGet will retrieve data about the page of the url from the server. Then it will save the variables specified by the map, for that see the "Show Map" button on the page of the url. Argument name will determine under which name the data will be saved. xvar[name] is always an array, even if only one url is called:
 
@@ -53,7 +53,7 @@ This xcGet will save the data of the page in xvar.storeGet[0]. A possible variab
 
 xcPost: function
 
-xcPost(name, get, inputs, save)
+    xcPost(name, get, inputs, save);
 
 xcPost will send data to the server. It does not save anything under the name argument like xcGet does, but it is used in the console.log to keep you up to date. The get argument is meant for the name of the xcGet function of the page it has to send, so it can get the url and the document html from there. For the inputs you will have to fill in an array with inputs, with each element an array of two elements, the first one the name of the input and the second one the replacement, also an array. It looks like this: \[[input1, replacement1], [input2, replacement2], [input3, replacement3], ...\], with replacement3 an array with the same length as there are inputs. Argument save is the name of the submit button, check the "Show Map" button for that. An example for a trade hall page of a store would be:
 
@@ -63,6 +63,6 @@ xcPost will send data to the server. It does not save anything under the name ar
 
 xcList: function
 
-xcList()
+    xcList();
 
 xcList takes the first element out of the xlist array. This element has to be a function. It executes this function and the rest of the array moves one place up: this second will become first, the third becomes second, etc. When the function is complete and all server calls (xcGet and xcPost) are return, it takes the first element again to do the same until there are no elements in xlist anymore.
