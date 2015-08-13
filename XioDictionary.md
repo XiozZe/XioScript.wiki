@@ -10,6 +10,9 @@ When you are not in developer mode, you can only access the "XioFunctions"-butto
 
 Every subdivision in Virtonomics has a certain type. This type is defined by the image on the unit list. For example, all factories have the type 'workshop', hairdressing salons have the type 'hairdressing', stores have the type 'shop', etc.
 
+### XioExtension
+
+A XioExtension is a small function that is able to do the same as a XioFunction. The biggest difference is that a XioExtension automatically fires itself when you browse to the pages specified in the script. You can toggle a XioExtension on and off in the XioFunctionsMenu.
 ### XioFunction
 
 A XioFunction is a small function that is able to collect data, change values, etc. Every XioFunction has it's own button in the XioFunctionsMenu. All XioFunctions work independent from each other, but they all need the XSCF and the XSML.
@@ -17,10 +20,6 @@ A XioFunction is a small function that is able to collect data, change values, e
 ### XioFunctionsMenu
 
 The XioFunctionsMenu is the menu on the unit list that shows itself when you press the "XioFunctions"-button. You can close it again by pressing the X in the top right corner. It contains XioExtensions and XioFunctions.
-
-### XioFunction
-
-A XioExtension is a small function that is able to do the same as a XioFunction. The biggest difference is that a XioExtension automatically fires itself when you browse to the pages specified in the script. You can toggle a XioExtension on and off in the XioFunctionsMenu
 
 ### XSCF
 
