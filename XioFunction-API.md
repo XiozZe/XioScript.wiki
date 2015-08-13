@@ -1,6 +1,6 @@
 #XioFunction API
 
-Here you can look up all the functions and variables you can use in your own XioFunction
+Here you can look up all the functions and variables you can use in your own XioFunction or XioExtensions
 
 ### xvar
 
