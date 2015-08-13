@@ -1,10 +1,10 @@
 # How to use
 
-A new button has appeared on the main page of your company, called "XioFunctions". Pressing it will do two things: first it shows the XioFunctionsMenu with buttons to activate a XioFunction or a XioExtension, and second it enables you to select subdivisions from your unit list.
+A new button has appeared on the main page of your company, called "Show XF". Pressing it will do two things: first it shows the XioFunctionsMenu with buttons to activate a XioFunction or a XioExtension, and second it enables you to select subdivisions from your unit list.
 
 ## Using a XioExtension
 
-The button in the XioFunctionsMenu is a toggle button: when the button is bright white, the XioExtension is on, and when it is grey, it is off. XioExtensions are functions that fire automatically when you visit specified pages. The data in the local storage of the browser will track which XioExtensions are on and which are off. Hover your mouse over the button in the XioFunctionsMenu to see a tooltip with the description of the function.
+The buttons in the XioFunctionsMenu are toggle button: when the button is white, the XioExtension is on, and when it is grey, it is off. XioExtensions are functions that fire automatically when you visit specified pages. The data in the local storage of the browser will track which XioExtensions are on and which are off. Hover your mouse over the button in the XioFunctionsMenu to see a tooltip with the description of the function.
 
 ## Using a XioFunction
 
