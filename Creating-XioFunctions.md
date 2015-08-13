@@ -10,7 +10,7 @@ First things first: set your XioScript in developer mode. No worries, it's not s
 
 What should we do with it? You guessed it right. Change false in true! Save it and go to Virtonomics. On most of the pages there should be a new button called "Show Map".
 
-Now we want a place to develop our XioFunction script. Go to your documents in your computer, make a new textfile and save it as "MyXioFunction.js" Be sure you got that ".js" extension. If you are own Chrome, go to your extensions and check "Allow access to file URLs". In your XSUS.user.js, add a new @require line, with instead of a GitHub link, the path of your scripting file:
+Now, we want a place to develop our XioFunction script. Go to your documents in your computer, make a new textfile and save it as "MyXioFunction.js". Be sure you got that ".js" extension. If you are own Chrome, go to your extensions and check "Allow access to file URLs" of your Tampermonkey add-on. In your XSUS.user.js, add a new @require line, with instead of a GitHub link, the path of your scripting file:
 
     // @require        file:///C:\Users\XiozZe\Documents\Virtonomics\MyOwnXioFunction.js
 
