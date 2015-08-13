@@ -50,6 +50,8 @@ This is how every XioFunction starts. The "row" is the row wherein your XioFunct
         }
     });
 
+Save your work and check the main page of your company. The XioFunctionsMenu already should have a new button called "Required Supply". If you press it, nothing happens (because we haven't written any code yet). From now on, saving your script and reloading the page should immediately result to changes. 
+
 The first thing we want our XioFunction to do is to read the unit list page to see which subdivisions are selected. We use the pre-made "xcMain()" function for that. This function accepts two arguments, but we don't need the second (Check the XioFunction API for details later). The first argument is an array of subdivision types. Open the unit list, press "Show Map", and search in the table for the name of your pastry. We see that the "subType" (subdivision type) of our pastry "workshop" is. So we want our function to run with workshops. We fill in "xcMain(["workshop"]);":
 
     XSCL.push({
@@ -145,6 +147,4 @@ Of course we also have a way to do that. First we cut the script in pieces, and 
         }
     });
 
-## Finishing touch
-
-Good and well that you have been able to create your own XioFunction, but isn't it a bit greedy not to share them? Create a GitHub account, and [[pull a request|https://help.github.com/articles/using-pull-requests/]] with your new XioFunction! Then I can add them to the library so everyone can find them.
+Congratulations! You have finished your first XioFunction! You should be able to fully use it now with the XioFunctionsMenu.
