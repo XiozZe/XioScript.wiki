@@ -10,6 +10,8 @@ Firefox has the Greasemonkey add-on. Add it [[here|https://addons.mozilla.org/nl
 
 For chrome, install your Tampermonkey add-on [[here|https://tampermonkey.net/]]. 
 
+Safari uses Tampermonkey as well: [[here||http://tampermonkey.net/index.php?ext=dhdg&browser=safari]].
+
 ## Adding XioScript
 
 To install XioScript, go to the [[XSUS.user.js|https://github.com/XiozZe/XioScript/blob/master/XSUS.user.js]] of this github, and press on "Raw". Your add-on will ask to install the script. 
