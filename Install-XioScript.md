@@ -10,7 +10,7 @@ Firefox has the Greasemonkey add-on. Add it [[here|https://addons.mozilla.org/nl
 
 For chrome, install your Tampermonkey add-on [[here|https://tampermonkey.net/]]. 
 
-Safari uses Tampermonkey as well: [[here||http://tampermonkey.net/index.php?ext=dhdg&browser=safari]].
+Safari uses Tampermonkey as well: [[here|http://tampermonkey.net/index.php?ext=dhdg&browser=safari]].
 
 ## Adding XioScript
 
