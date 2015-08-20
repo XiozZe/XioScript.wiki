@@ -14,6 +14,8 @@ Then, press the button in the XioFunctionMenu of the XioFunction you want to use
 
 To know what a XioFunction actually does, hover your mouse over the XioFunction button. A tooltip will appear with the description of the XioFunction made by his creator. 
 
+Some XioFunctions may use a variable that you have to put in yourself after pressing the button. In that case a dialog will appear where you have to fill in the requested variable. By press "Go", the function will continue to work with your given variable. You can cancel this XioFunction by closing the dialog.
+
 There is a possibility to create functions without the need of selecting subdivisions. These do their selecting themselves by using the name or type of the subdivisions, or are not related to subdivisions.
 
 ## Adding and removing XioFunctions and XioExtensions
