@@ -1,6 +1,6 @@
 #XioFunction API
 
-Here you can look up all the functions and variables you can use in your own XioFunction or XioExtensions
+Here you can look up all the functions and variables you can use in your own XioFunction or XioExtensions. Note that although certain kind of functions only have uses in XioFunctions and others in XioExtensions, all functions are available for both types.
 
 ### xvar
 
@@ -27,7 +27,7 @@ xcMain: function
 
     xcMain(typeArray, filter);
 
-xcMain does the same thing xcGet does but then with the unit list page. It also uses data directly from the open page, and not making a call to the server. That's way xcMain does not have to be in the xlist. All data is stored in xvar.main.
+xcMain is a function used by XioFunction, and it does the same thing xcGet does but then with the unit list page. It also uses data directly from the open page, therefore is does not make a call to the server. That's why xcMain does not have to be in the xlist. All data is stored in xvar.main.
 
 After mapping the values of the unit list, it goes through the subdivision type of the selected subdivision to see if they match one of the elements in the typeArray. If it does, the id will be saved in xvar.main.xcId. In addition to selecting on subTypes, is it also possible to select on subNames using the filter argument. If filter is true, then it will save the id, and if filter is false, it will discard the id. See below:
 
@@ -36,6 +36,36 @@ After mapping the values of the unit list, it goes through the subdivision type 
     });
 
 Only if the subName does not contain "NoXio", it will save the id in xvar.main.xcId.
+
+### xcHere
+
+xcHere: function
+
+    xcHere();
+
+xcHere looks a lot like xcMain, but this one is for XioExtensions. It also uses data directly from the open page, and not making a call to the server. The data is stored in xvar.here.
+
+### xc$
+
+xc$: function
+
+    xc$(varName);
+
+xc$() returns a jQuery object, just like $() would do. It looks up the varName in the XSML, and uses the path to create a jQuery object. It is useful for adding html or editing the style.
+
+### xcUser
+
+xcUser: function
+
+    xcUser(text, varName)
+
+xcUser is a function that should be placed within the xlist, although it does not call to the server, it calls to you. When running the function, you will receive a dialog box where you will have to fill in a variable. Argument "text" is a string that shows you the message/description the dialog will give you. The Argument varName shows where it will save the variable: in xvar.play[varName]. Example:
+
+    xcUser("Give me your name!", "yourName")
+
+If you fill in: XiozZe, you can find the string "XiozZe" in xvar.play.yourName.
+
+Regarding xcList: xcList will wait until you have filled in the variable before moving on to the next code block.
 
 ### xcGet
 
@@ -66,3 +96,5 @@ xcList: function
     xcList();
 
 xcList takes the first element out of the xlist array. This element has to be a function. It executes this function and the rest of the array moves one place up: this second will become first, the third becomes second, etc. When the function is complete and all server calls (xcGet and xcPost) are return, it takes the first element again to do the same until there are no elements in xlist anymore.
+
+Whether a XioFunction or XioExtension actually uses the xlist or not, the piece of code should always end with xcList(), as it contains the tools to round the XioFunction/Extension up.
