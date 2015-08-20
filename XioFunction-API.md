@@ -13,7 +13,7 @@ Every time you run a function, xvar is emptied, and given two items: first the n
         play : {}
     };
 
-When a XioFunction finishes, it will post "All Done!" in the console.log, but also the content of xvar. 
+When a XioFunction starts, it will send the xvar to the console.log. The console log will show the state and contents of xvar at the moment you open xvar.
 
 ### xlist
 
