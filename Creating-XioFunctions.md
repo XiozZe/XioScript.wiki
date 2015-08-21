@@ -1,1 +1,0 @@
-This page will further dig into the scripting of XioFunctions and XioExtensions. It is required to have read the [[My First XioFunction|My First XioFunction]] page.
