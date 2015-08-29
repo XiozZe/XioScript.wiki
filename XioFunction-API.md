@@ -96,5 +96,3 @@ xcList: function
     xcList();
 
 xcList takes the first element out of the xlist array. This element has to be a function. It executes this function and the rest of the array moves one place up: this second will become first, the third becomes second, etc. When the function is complete and all server calls (xcGet and xcPost) are return, it takes the first element again to do the same until there are no elements in xlist anymore.
-
-Whether a XioFunction or XioExtension actually uses the xlist or not, the piece of code should always end with xcList(), as it contains the tools to round the XioFunction/Extension up.
