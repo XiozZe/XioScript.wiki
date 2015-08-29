@@ -1,3 +1,5 @@
+_Currently, in version 10.1, enabling your own XioFunctions/XioExtensions is possible, but the @require line will be overwritten when an update is installed. A solution is still to be found._
+
 # Creating XioFunctions
 
 Is it really true that I can add my own XioFunctions? Yes that is true. But did you know that it is quite easy as well? You'll need a bit of javascript knowledge though. Our first XioFunction will be a function to set the supply of factories equal to the required amount.
