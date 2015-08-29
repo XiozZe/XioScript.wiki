@@ -4,13 +4,7 @@ Is it really true that I can add my own XioFunctions? Yes that is true. But did 
 
 ## Settings for the Developer
 
-First things first: set your XioScript in developer mode. No worries, it's not scary. Go to your XSUS.user.js and edit this line: 
-
-    var developer = false;
-
-What should we do with it? You guessed it right. Change false in true! Save it and go to Virtonomics. On most of the pages there should be a new button called "Show Map".
-
-Now, we want a place to develop our XioFunction script. Go to your documents in your computer, make a new textfile and save it as "MyXioFunction.js". Be sure you got that ".js" extension. If you are own Chrome, go to your extensions and check "Allow access to file URLs" of your Tampermonkey add-on. In your XSUS.user.js, add a new @require line, with instead of a GitHub link, the path of your scripting file:
+First, we want a place to develop our XioFunction script. Go to your documents in your computer, make a new textfile and save it as "MyXioFunction.js". Be sure you got that ".js" extension. If you are own Chrome, go to your extensions and check "Allow access to file URLs" of your Tampermonkey add-on. In your XSUS.user.js, add a new @require line, after the @require line of the XSCF.js, with instead of a GitHub link, the path of your scripting file:
 
     // @require        file:///C:\Users\XiozZe\Documents\Virtonomics\MyOwnXioFunction.js
 
@@ -18,7 +12,7 @@ It is important to use the exact same syntax as given here. Now open your "MyOwn
 
 ## Mapping
 
-Before we are going to script, we want to know what this new "Show Map" button does. Press it. A green table and colorful overlays will show up on some pages, while on other page nothing happens. We call all the pages where the table does show up "Mapped". These are the pages XioScript can read and therefore you can use for your XioFunction. Over time new pages will be mapped, but this is a time consuming process, so it will take a while.
+Before we are going to script, we first going to discover a great tool: the "Show Map" XioExtension. Toggle it on. A green table and colorful overlays will show up on some pages, while on other page nothing happens. We call all the pages where the table does show up "Mapped". These are the pages XioScript can read and therefore you can use for your XioFunction. Over time new pages will be mapped, but this is a time consuming process, so it will take a while.
 
 Why does a page has to be mapped? Your XioFunction needs to read the data on the page to be able to work with it. You cannot say to XioScript "Just use that number after the word 'required' and fill it in in that box on the right". We have to guide XioScript to the right values. Let's go to a factory with a product that requires at least two different materials. A factory for pastries for example. Go to the supply page and press the "Show Map" button. The table shows four "variables": "required", "stock", "parcel" and "avail". Hover your mouse over the green overlays on the page. Tooltips with these variable names will show up. The place where you put in the supply amount is called "parcel". In the table we will find the values XioScript return if we ask for the name of one of the variables at the top, in array. So if I ask for "parcel[1]" XioScript will return the second value of the supply inputs.
 
