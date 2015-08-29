@@ -17,3 +17,7 @@ Safari uses Tampermonkey as well: [[here|http://tampermonkey.net/index.php?ext=d
 To install XioScript, go to the [[XSUS.user.js|https://github.com/XiozZe/XioScript/blob/master/XSUS.user.js]] of this github, and press on "Raw". Your add-on will ask to install the script. 
 
 Now, check your virtonomics unit list for the "Show XF" button! 
+
+## Updates
+
+As from version 10.1, XioScript will automatically update. Greasymonkey and Tampermonkey both have a default daily check for updates for all installed userscripts.
