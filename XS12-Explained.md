@@ -8,9 +8,14 @@
 * My company: The policy will be always set to "Only to my company"
 * My corporation: The policy will be always set to "Only to members of the corporation"
 
-### Supply (Production, Retail and Service)
+### Supply (Production and Service)
 * Zero supply: The supply will be always set to zero
 * Required: For production buildings, the supply will be always set equal to the required amount. For retail buildings, the supply will be set equal to the sold amount. For service buildings, the supply will be set equal to the maximum consumption.
-* 3x stock: For production buildings, the supply will be set equal to four times the required amount minus the stock, with an upper boundary of three times the required amount. For retail buildings, the supply will be set equal to four times the sold amount minus the stock, with an upper boundary of three times the sold amount. For service buildings, the supply will be set equal to four times the maximum consumption minus the stock, with an upper boundary of three times the maximum consumption. 
+* 3x stock: For production buildings, the supply will be set equal to four times the required amount minus the stock, with an upper boundary of three times the required amount.  For service buildings, the supply will be set equal to four times the maximum consumption minus the stock, with an upper boundary of three times the maximum consumption. 
 
 Note: If one or more suppliers are missing, or too many suppliers (more than one for each good) are present, all supply will be set to zero and you will receive a warning.
+
+### Supply (Retail)
+* Zero supply: The supply will be always set to zero
+* Required: The supply will be set equal to the sold amount.
+* 3x stock: The supply will be set equal to four times the sold amount minus the stock, with an upper boundary of three times the sold amount.
