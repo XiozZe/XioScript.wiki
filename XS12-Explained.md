@@ -17,5 +17,6 @@ Note: If one or more suppliers are missing, or too many suppliers (more than one
 
 ### Supply (Retail)
 * Zero supply: The supply will be always set to zero
-* Required: The supply will be set equal to the sold amount.
+* Sold: The supply will be set equal to the sold amount.
+* Sold++: The supply will be set equal to the sold amount, but when the stock is equal to the purchased amount (all stock was sold out last update) it will increase the supply order by 20%.
 * 3x stock: The supply will be set equal to four times the sold amount minus the stock, with an upper boundary of three times the sold amount.
