@@ -1,6 +1,10 @@
 ### Price (Production and Warehouses)
 * Zero Price: Price will be always set to zero
-* Prime cost: Price will be always set equal to the prime cost. If the prime cost is zero or nonexistent, the price will be set to zero.
+* Prime cost: Price will be always set equal to the prime cost.
+* CTIE: Price will be set to the prime cost increased by the CTIE. The upper boundary for the price is 30x IP.
+* Profit Tax: Price will be set to the prime cost increased by the CTIE and the Profit Tax. The upper boundary for the price is 30x IP.
+* 1x IP: Price will be set equal to the IP for the corresponding product
+* 30x IP: Price will be set equal to 30 times the IP for the corresponding product
 
 ### Sale Policy (Production and Warehouses)
 * Not for sale: The policy will be always set to "Not for sale"
