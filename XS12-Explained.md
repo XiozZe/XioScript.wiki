@@ -1,8 +1,8 @@
-### Price (Production)
+### Price (Production and Warehouses)
 * Zero Price: Price will be always set to zero
 * Prime cost: Price will be always set equal to the prime cost. If the prime cost is zero or nonexistent, the price will be set to zero.
 
-### Sale Policy (Production)
+### Sale Policy (Production and Warehouses)
 * Not for sale: The policy will be always set to "Not for sale"
 * Any customer: The policy will be always set to "To any customer"
 * My company: The policy will be always set to "Only to my company"
