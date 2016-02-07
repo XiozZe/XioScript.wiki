@@ -1,0 +1,15 @@
+### Price (Production)
+* Zero Price: Price will be always set to zero
+* Prime cost: Price will be always set equal to the prime cost. If the prime cost is zero or nonexistent, the price will be set to zero.
+
+### Sale Policy (Production)
+* Not for sale: The policy will be always set to "Not for sale"
+* Any customer: The policy will be always set to "To any customer"
+* My company: The policy will be always set to "Only to my company"
+* My corporation: The policy will be always set to "Only to members of the corporation"
+
+### Supply (Production and Service)
+* Zero supply: The supply will be always set to zero
+* Required: For production buildings, the supply will be always set equal to the required amount. For service buildings, the supply will be set equal to the maximum consumption.
+* 2x stock: For production buildings, the supply will be set equal to three times the required amount minus the stock, with an upper boundary of two times the required amount. For service buildings, the supply will be set equal to three times the maximum consumption minus the stock, with an upper boundary of two times the maximum consumption. 
+Note: If one or more suppliers are missing, all supply will be set to zero and you will receive a warning.
