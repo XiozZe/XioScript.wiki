@@ -24,3 +24,14 @@ Note: If one or more suppliers are missing, or too many suppliers (more than one
 * Sold: The supply will be set equal to the sold amount.
 * Sold++: The supply will be set equal to the sold amount, but when the stock is equal to the purchased amount (all stock was sold out last update) it will increase the supply order by 20%.
 * 3x stock: The supply will be set equal to four times the sold amount minus the stock, with an upper boundary of three times the sold amount.
+
+### Salary (All)
+* Required salary: The salary will be set to let the skill match the required skill. The lower boundary of the salary is 0.8 * city salary, and the upper boundary 500 * city salary.
+
+### Training (All)
+* Always train: When the subdivision is not in training, it will set a new training schedule of 4 days.
+* Train city salary: When the subdivision is not in training, and the current salary is higher than the city average salary, it will set a new training schedule of 4 days.
+
+Note: Training functions will always take place after the salary functions.
+
+### Equipment
