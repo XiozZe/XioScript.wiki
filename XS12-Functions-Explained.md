@@ -22,7 +22,7 @@ Red: shows stats with the top manager with bonuses.
 * Required: For production buildings, the supply will be always set equal to the required amount. For retail buildings, the supply will be set equal to the sold amount. For service buildings, the supply will be set equal to the maximum consumption.
 * 3x stock: For production buildings, the supply will be set equal to four times the required amount minus the stock, with an upper boundary of three times the required amount.  For service buildings, the supply will be set equal to four times the maximum consumption minus the stock, with an upper boundary of three times the maximum consumption. 
 
-Note: If one or more suppliers are missing, or too many suppliers (more than one for each good) are present, all supply will be set to zero and you will receive a warning.
+If one or more suppliers are missing, or too many suppliers (more than one for each good) are present, all supply will be set to zero and you will receive a warning.
 
 ### Supply (Retail)
 * Zero supply: The supply will be always set to zero
@@ -34,17 +34,19 @@ Note: If one or more suppliers are missing, or too many suppliers (more than one
 * Required equipment: Only completely broken pieces will be repaired. The quality of the equipment will always be above required, but it will reduce the quality if possible. If the quality of the equipment is below required before repairing, it will first increase the quality to required.
 * Maximal equipment: Only completely broken pieces will be repaired. The quality of the equipment will steadily increase over time, but it is capped by the Top1.
 
+Equipment will be bought from the world market, from any supplier.
+
 ### Salary
 * Required salary: The salary will be set to let the skill match the required skill. 
 * Target salary: The salary will be set to the maximum allowed by the Top1. The function uses the manager qualification without bonuses.
 * Maximum salary: The salary will be set to the maximum allowed by the Top1. The function uses the manager qualification with bonuses.
 
-Note: Of every salary function, the lower boundary of the salary is 0.8 * city salary, and the upper boundary 500 * city salary.
+For every salary function, the lower boundary of the salary is 0.8 * city salary, and the upper boundary 500 * city salary.
 
-Note: Salary functions will always take place after the equipment functions.
+Salary functions will always take place after the equipment functions.
 
 ### Training
 * Always train: When the subdivision is not in training, it will set a new training schedule of 4 days.
 * Train city salary: When the subdivision is not in training, and the current salary is higher than the city average salary, it will set a new training schedule of 4 days.
 
-Note: Training functions will always take place after the salary functions.
+Training functions will always take place after the salary functions.
