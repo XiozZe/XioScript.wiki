@@ -8,4 +8,4 @@ XioScript is an userscript for the economic simulation game [[Virtonomics|http:/
 
 * If you want to know how to use and update XioScript check the [[basic usage|Using XioScript]] page.
 
-![Unit List](/XiozZe/XioScript/blob/master/Screenshots/UnitList.png "Unit List Buttons!")
+//![Unit List](/XiozZe/XioScript/blob/master/Screenshots/UnitList.png "Unit List Buttons!")
