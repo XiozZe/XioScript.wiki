@@ -38,6 +38,7 @@ If one or more suppliers are missing, or too many suppliers (more than one for e
 * Maximal equipment: Only completely broken pieces will be repaired. The quality of the equipment will steadily increase over time, but it is capped by the Top1.
 
 Equipment will be bought from the world market, from any supplier.
+Equipment functions will always take place after the technology functions.
 
 ### Salary
 * Required salary: The salary will be set to let the skill match the required skill. 
