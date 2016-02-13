@@ -40,6 +40,7 @@ Note: If one or more suppliers are missing, or too many suppliers (more than one
 * Maximum salary: The salary will be set to the maximum allowed by the Top1. The function uses the manager qualification with bonuses.
 
 Note: Of every salary function, the lower boundary of the salary is 0.8 * city salary, and the upper boundary 500 * city salary.
+
 Note: Salary functions will always take place after the equipment functions.
 
 ### Training
