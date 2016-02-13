@@ -1,6 +1,6 @@
 # XioScript Wiki
 
-This wiki contains information about how to install, use and contribute to XioScript 10.0.
+This wiki contains information about how to install and use XioScript 10.1 and 12.
 
 XioScript is an userscript for the economic simulation game [[Virtonomics|http://virtonomics.com/]]. It is made to deal with your boring daily chores in the game, like updating pricing and supply, sending employees to training, setting the salary of your employees to required, repairing equipment, etc. 
 
