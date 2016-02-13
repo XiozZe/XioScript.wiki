@@ -30,6 +30,9 @@ If one or more suppliers are missing, or too many suppliers (more than one for e
 * Sold++: The supply will be set equal to the sold amount, but when the stock is equal to the purchased amount (all stock was sold out last update) it will increase the supply order by 20%.
 * 3x stock: The supply will be set equal to four times the sold amount minus the stock, with an upper boundary of three times the sold amount.
 
+### Technology
+* Introduce researched: When a new technology is researched and therefore the price of a higher level technology is $0.00 (excluding cost of introduction), the new technology will be introduced.
+
 ### Equipment
 * Required equipment: Only completely broken pieces will be repaired. The quality of the equipment will always be above required, but it will reduce the quality if that is cheaper. If the quality of the equipment is below required before repairing, it will first increase the quality to required.
 * Maximal equipment: Only completely broken pieces will be repaired. The quality of the equipment will steadily increase over time, but it is capped by the Top1.
