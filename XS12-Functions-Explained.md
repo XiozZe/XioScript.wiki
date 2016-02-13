@@ -31,7 +31,7 @@ If one or more suppliers are missing, or too many suppliers (more than one for e
 * 3x stock: The supply will be set equal to four times the sold amount minus the stock, with an upper boundary of three times the sold amount.
 
 ### Equipment
-* Required equipment: Only completely broken pieces will be repaired. The quality of the equipment will always be above required, but it will reduce the quality if possible. If the quality of the equipment is below required before repairing, it will first increase the quality to required.
+* Required equipment: Only completely broken pieces will be repaired. The quality of the equipment will always be above required, but it will reduce the quality if that is cheaper. If the quality of the equipment is below required before repairing, it will first increase the quality to required.
 * Maximal equipment: Only completely broken pieces will be repaired. The quality of the equipment will steadily increase over time, but it is capped by the Top1.
 
 Equipment will be bought from the world market, from any supplier.
