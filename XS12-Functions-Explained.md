@@ -1,3 +1,8 @@
+### TopManagerStats:
+Green: shows stats not related to the top manager.
+Blue: shows stats with the top manager without bonuses.
+Red: shows stats with the top manager with bonuses.
+
 ### Price (Production and Warehouses)
 * Zero Price: Price will be always set to zero
 * Prime cost: Price will be set equal to the prime cost.
@@ -6,7 +11,7 @@
 * 1x IP: Price will be set equal to the IP for the corresponding product
 * 30x IP: Price will be set equal to 30 times the IP for the corresponding product
 
-### Sale Policy (Production and Warehouses)
+### Sale Policy
 * Not for sale: The policy will be always set to "Not for sale"
 * Any customer: The policy will be always set to "To any customer"
 * My company: The policy will be always set to "Only to my company"
@@ -25,13 +30,20 @@ Note: If one or more suppliers are missing, or too many suppliers (more than one
 * Sold++: The supply will be set equal to the sold amount, but when the stock is equal to the purchased amount (all stock was sold out last update) it will increase the supply order by 20%.
 * 3x stock: The supply will be set equal to four times the sold amount minus the stock, with an upper boundary of three times the sold amount.
 
-### Salary (All)
-* Required salary: The salary will be set to let the skill match the required skill. The lower boundary of the salary is 0.8 * city salary, and the upper boundary 500 * city salary.
+### Equipment
+* Required equipment: Only completely broken pieces will be repaired. The quality of the equipment will always be above required, but it will reduce the quality if possible. If the quality of the equipment is below required before repairing, it will first increase the quality to required.
+* Maximal equipment: Only completely broken pieces will be repaired. The quality of the equipment will steadily increase over time, but it is capped by the Top1.
 
-### Training (All)
+### Salary
+* Required salary: The salary will be set to let the skill match the required skill. 
+* Target salary: The salary will be set to the maximum allowed by the Top1. The function uses the manager qualification without bonuses.
+* Maximum salary: The salary will be set to the maximum allowed by the Top1. The function uses the manager qualification with bonuses.
+
+Note: Of every salary function, the lower boundary of the salary is 0.8 * city salary, and the upper boundary 500 * city salary.
+Note: Salary functions will always take place after the equipment functions.
+
+### Training
 * Always train: When the subdivision is not in training, it will set a new training schedule of 4 days.
 * Train city salary: When the subdivision is not in training, and the current salary is higher than the city average salary, it will set a new training schedule of 4 days.
 
 Note: Training functions will always take place after the salary functions.
-
-### Equipment
