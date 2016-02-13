@@ -1,7 +1,7 @@
 ### TopManagerStats:
-Green: shows stats not related to the top manager.
-Blue: shows stats with the top manager without bonuses.
-Red: shows stats with the top manager with bonuses.
+* Green: shows stats not related to the top manager.
+* Blue: shows stats with the top manager without bonuses.
+* Red: shows stats with the top manager with bonuses.
 
 ### Price (Production and Warehouses)
 * Zero Price: Price will be always set to zero
