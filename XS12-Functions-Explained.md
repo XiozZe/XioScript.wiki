@@ -19,7 +19,7 @@
 
 ### Supply (Production and Service)
 * Zero supply: The supply will be always set to zero
-* Required: For production buildings, the supply will be always set equal to the required amount. For retail buildings, the supply will be set equal to the sold amount. For service buildings, the supply will be set equal to the maximum consumption.
+* Required: For production buildings, the supply will be always set equal to the required amount. For service buildings, the supply will be set equal to the maximum consumption.
 * 3x stock: For production buildings, the supply will be set equal to four times the required amount minus the stock, with an upper boundary of three times the required amount.  For service buildings, the supply will be set equal to four times the maximum consumption minus the stock, with an upper boundary of three times the maximum consumption. 
 
 If one or more suppliers are missing, or too many suppliers (more than one for each good) are present, all supply will be set to zero and you will receive a warning.
@@ -30,15 +30,29 @@ If one or more suppliers are missing, or too many suppliers (more than one for e
 * Sold++: The supply will be set equal to the sold amount, but when the stock is equal to the purchased amount (all stock was sold out last update) it will increase the supply order by 20%.
 * 3x stock: The supply will be set equal to four times the sold amount minus the stock, with an upper boundary of three times the sold amount.
 
+### Supply (Warehouse)
+* Zero supply: The supply will be always set to zero
+* Required: The supply will be always set equal to the required amount, spread out over different suppliers: The supplier with the lowest Price / Quality ratio will be picked first, moving on to the second in the list when the demand exceeds the available amount.
+* Required (world): The supply will be always set equal to the required amount, spread out over different suppliers: The supplier with the lowest PQR (Price / Quality Ratio) will be picked first, moving on to the second in the list when the demand exceeds the available amount. The script will dynamically contract different suppliers from the world market, searching for the lowest PQR. Suppliers with zero goods available and suppliers which aren't needed are removed.
+* 2x stock: The supply will be always set equal to three times the required amount minus the stock, with an upper boundary of two times the required amount, spread out over different suppliers: The supplier with the lowest Price / Quality ratio will be picked first, moving on to the second in the list when the demand exceeds the available amount.
+* 2x stock (world): The supply will be always set equal to three times the required amount minus the stock, with an upper boundary of two times the required amount, spread out over different suppliers: The supplier with the lowest Price / Quality ratio will be picked first, moving on to the second in the list when the demand exceeds the available amount. The script will dynamically contract different suppliers from the world market, searching for the lowest PQR. Suppliers with zero goods available and suppliers which aren't needed are removed
+* Maximum supply: The supply will be always set to 1.000.000.000.
+
+Warehouse Supply functions will always take place after the other supply functions, the production price functions and the policy functions.
+
 ### Technology
-* Introduce researched: When a new technology is researched and therefore the price of a higher level technology is $0.00 (excluding cost of introduction), the new technology will be introduced.
+* Introduce researched: When a new technology is researched and therefore the price of a higher level technology is $0.00 (excluding cost of introduction), the new technology will be introduced. This will not exceed the maximum technology level given by the current Top Manager.
+
+### Research (Step 1)
+* Last researched: If no project is currently running, one level higher than the last finished project will be started.
 
 ### Equipment
+* Q2.00 equipment: Repairs only completely broken pieces (pieces can also be animals). The quality of the equipment used for the repair will always be Q2.00 from the cheapest source. If Q2.00 is not available, the subdivision will not be repaired.
 * Required equipment: Only completely broken pieces will be repaired. The quality of the equipment will always be above required, but it will reduce the quality if that is cheaper. If the quality of the equipment is below required before repairing, it will first increase the quality to required.
 * Maximal equipment: Only completely broken pieces will be repaired. The quality of the equipment will steadily increase over time, but it is capped by the Top1.
 
 Equipment will be bought from the world market, from any supplier.
-Equipment functions will always take place after the technology functions.
+Equipment functions will always take place after the technology and research functions.
 
 ### Salary
 * Required salary: The salary will be set to let the skill match the required skill. 
