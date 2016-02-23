@@ -1,17 +1,10 @@
-# How to use
+XS12 main purpose is to take over daily tasks. To be able to do so, you as user decides which tasks XS12 has to execute on which subdivisions. XS12 will remember all the things you tell him to do, so you only have to say: "GO!" and XS12 does all you have told him to do. Every day. 
 
-A new button has appeared on the main page of your company, called "Show XF". Pressing it will do two things: first it shows the XioFunctionsMenu with buttons to activate a XioFunction or a XioExtension, and second it enables you to select subdivisions from your unit list.
+This may sound magical to you, but it is really as simple as that. The main idea behind this userscript: XioScript 12, is to get rid of all your laundry by pressing that "XioMaintenance"-button floating above your unit list. 
 
-## Using a XioExtension
+So how can I use it? Above a lot of pages of a lot of subdivisions, you will see drop-down menu's where you can choose what XS12 has to do on that page. For example, if you browse to the sale page of a production building, you will find a drop-down list with price functions. One of those functions is called "prime cost". If this function is selected, and you fire the "XioMaintenance"-button, the prices of that single subdivision will be set to prime cost. For further explanation of what each option does, check the [XS12 Functions Explained](https://github.com/XiozZe/XioScript/wiki/XS12-Functions-Explained) page.
 
-The buttons in the XioFunctionsMenu are toggle button: when the button is white, the XioExtension is on, and when it is grey, it is off. XioExtensions are functions that fire automatically when you visit specified pages. The data in the local storage of the browser will track which XioExtensions are on and which are off. Hover your mouse over the button in the XioFunctionsMenu to see a tooltip with the description of the function.
+Using this "trick", you can bundle all your daily tasks with a single click on a button, and the best thing is: your browser will remember the options when you close your browser! This means that if you have no time to love your growing cash-tree today, you let your new handcrafted script take care of it! 
 
-## Using a XioFunction
+More technical: the instance you select an option of a drop-down menu, it is saved. You don't have to manually save or reload the page. Also, if you want to cancel the XioMaintenance function, you can just reload the page without harm. Be careful with changing values while the function is running. Although the chance something is going wrong is low, the values you just set may be used or overwritten, and that's why I would advice against it.
 
-Most XioFunctions require you to select some subdivisions first. To select one subdivision, simply click somewhere in the row of a subdivision. It is also possible to select multiple subdivisions. You can do that the same way as selecting units in a RTS-game: press the mouse-button down, move your mouse, release the mouse-button and you have selected your subdivisions. Selected subdivisions are marked by their yellow background. 
-
-Then, press the button in the XioFunctionMenu of the XioFunction you want to use. It will first filter out the subdivisions that do not match the required subdivision type, in case you have accidentally selected the wrong ones. During the function all XioFunction buttons are disabled. If you want to know how the progress is going, open your browser console (F12). Refreshing the page will cancel the function, although pages already changed will stay that way.
-
-To know what a XioFunction actually does, hover your mouse over the XioFunction button. A tooltip will appear with the description of the XioFunction made by his creator. 
-
-Some XioFunctions may use a variable that you have to put in yourself after pressing the button. In that case a dialog will appear where you have to fill in the requested variable. By press "Go", the function will continue to work with your given variable. You can cancel this XioFunction by closing the dialog.
