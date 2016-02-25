@@ -10,9 +10,15 @@ Using this "trick", you can bundle all your daily tasks with a single click on a
 
 More technical: the instance you select an option of a drop-down menu, it is saved. You don't have to manually save or reload the page. Also, if you want to cancel the XioMaintenance function, you can just reload the page without harm. Be careful with changing values while the function is running. Although the chance something is going wrong is low, the values you just set may be used or overwritten, and that's why I would advice against it.
 
+Note that no matter which subdivisions are present on the unit list, the XioMaintenance works on all subdivisions in your company which have an option set.
+
 ## XioOverview
 
 If you have a company with hundreds of subdivisions, it isn't always an easy task to know which subdivision is set on which function. This is where XioOverview comes in: pressing the button on the unit list will direct you to the same page, but with a slash attached to the url. On this page most information in the unit list is removed and replaced with the options you have chosen for that subdivision. Here you can change the options for your subdivision as well. Don't forget: you will not see changes before the XioMaintenance has run!
 
 You may note that some drop-down boxes are missing for a certain subdivision, even though it should be there (for example, a salary drop-down box is missing on a store subdivision). In that case, visit the page of the subdivision where the drop-down box belongs (i.e. the main page of the store). Just visiting is enough: if you reload the XioOverview page, the drop-down box should appear.
+
+You can also find two types of buttons on the XioOverview page: FIRE! and Generate. The FIRE! button does the same thing as the XioMaintenance button, but now only fires the functions relating to that subdivision (FIRE! on the row) or group (FIRE! on the column). This way if you have just bought a new subdivision, you can change the options of that subdivision and let the XioMaintenance only do his function on that subdivision. Also, if you want to execute only the supply functions of the subdivision, you can press the FIRE!-button next to the supply header.
+
+Every subdivision now also has a Generate button. If you just built a new subdivision and quickly let the options for the subdivision appear without having to browse to all the pages, you can use the Generate-button to retrieve the options related to that subdivision. If you are running XS12 for the first time, in general or on a new computer, you can use the Generate all-button to use the generate function on all subdivisions shown on the page.
 
