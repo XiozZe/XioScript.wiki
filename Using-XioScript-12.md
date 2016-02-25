@@ -22,3 +22,6 @@ You can also find two types of buttons on the XioOverview page: FIRE! and Genera
 
 Every subdivision now also has a Generate button. If you just built a new subdivision and quickly let the options for the subdivision appear without having to browse to all the pages, you can use the Generate-button to retrieve the options related to that subdivision. If you are running XS12 for the first time, in general or on a new computer, you can use the Generate all-button to use the generate function on all subdivisions shown on the page.
 
+Import and Export
+
+If you want to change browsers, you might want to take the options set with you. If you press the Export-button, a textbox with compressed data will appear. Copy that data and save it somewhere. If you now want to import that data, press the Import-button and paste the data in the textbox. Save and if the data is not false, the page will reload and all your options will be set.
