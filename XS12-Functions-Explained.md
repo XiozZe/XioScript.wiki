@@ -43,8 +43,8 @@ Warehouse Supply functions will always take place after the other supply functio
 ### Technology
 * Introduce researched: When a new technology is researched and therefore the price of a higher level technology is $0.00 (excluding cost of introduction), the new technology will be introduced. This will not exceed the maximum technology level given by the current Top Manager.
 
-### Research (Step 1)
-* Last researched: If no project is currently running, one level higher than the last finished project will be started.
+### Research
+* Continue research: (Step 1) If no project is currently running, one level higher than the last finished project will be started. (Step 3) The script will go through all possible factories that can be attached to the lab, looking for the highest load times efficiency. If the lab cannot find a factory with a efficiency and load higher than zero, it will give off a message and no factory will be set.
 
 ### Equipment
 * Q2.00 equipment: Repairs only completely broken pieces (pieces can also be animals). The quality of the equipment used for the repair will always be Q2.00 from the cheapest source. If Q2.00 is not available, the subdivision will not be repaired.
