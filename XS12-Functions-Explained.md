@@ -24,11 +24,15 @@
 
 If one or more suppliers are missing, or too many suppliers (more than one for each good) are present, all supply will be set to zero and you will receive a warning.
 
+Production supply functions will always take place after the policy functions and the production price functions
+
 ### Supply (Retail)
 * Zero supply: The supply will be always set to zero
 * Sold: The supply will be set equal to the sold amount.
 * Sold++: The supply will be set equal to the sold amount, but when the stock is equal to the purchased amount (all stock was sold out last update) it will increase the supply order by 20%.
 * 3x stock: The supply will be set equal to four times the sold amount minus the stock, with an upper boundary of three times the sold amount.
+
+Retail supply functions will always take place after the policy functions and the production price functions
 
 ### Supply (Warehouse)
 * Zero supply: The supply will be always set to zero
@@ -38,7 +42,7 @@ If one or more suppliers are missing, or too many suppliers (more than one for e
 * 2x stock (world): The supply will be always set equal to three times the required amount minus the stock, with an upper boundary of two times the required amount, spread out over different suppliers: The supplier with the lowest Price / Quality ratio will be picked first, moving on to the second in the list when the demand exceeds the available amount. The script will dynamically contract different suppliers from the world market, searching for the lowest PQR. Suppliers with zero goods available and suppliers which aren't needed are removed. The minimum supply value is 1.
 * Maximum supply: The supply will be always set to 1.000.000.000.
 
-Warehouse Supply functions will always take place after the other supply functions, the production price functions and the policy functions.
+Warehouse Supply functions will always take place after the production and the retail supply functions.
 
 ### Technology
 * Introduce researched: When a new technology is researched and therefore the price of a higher level technology is $0.00 (excluding cost of introduction), the new technology will be introduced. This will not exceed the maximum technology level given by the current Top Manager.
@@ -62,6 +66,10 @@ Equipment functions will always take place after the technology and research fun
 For every salary function, the lower boundary of the salary is 0.8 * city salary, and the upper boundary 500 * city salary.
 
 Salary functions will always take place after the equipment functions.
+
+### Holiday
+* Holiday: The holiday will always be turned on.
+* Working: The holiday will always be turned off.
 
 ### Training
 * Always train: When the subdivision is not in training, it will set a new training schedule of 4 days.
