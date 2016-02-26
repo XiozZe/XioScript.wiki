@@ -44,20 +44,6 @@ Retail supply functions will always take place after the policy functions and th
 
 Warehouse Supply functions will always take place after the production and the retail supply functions.
 
-### Technology
-* Introduce researched: When a new technology is researched and therefore the price of a higher level technology is $0.00 (excluding cost of introduction), the new technology will be introduced. This will not exceed the maximum technology level given by the current Top Manager.
-
-### Research
-* Continue research: (Step 1) If no project is currently running, one level higher than the last finished project will be started. (Step 3) The script will go through all possible factories that can be attached to the lab, looking for the highest load times efficiency. If the lab cannot find a factory with a efficiency and load higher than zero, it will give off a message and no factory will be set.
-
-### Equipment
-* Q2.00 equipment: Repairs only completely broken pieces (pieces can also be animals). The quality of the equipment used for the repair will always be Q2.00 from the cheapest source. If Q2.00 is not available, the subdivision will not be repaired.
-* Required equipment: Only completely broken pieces will be repaired. The quality of the equipment will always be above required, but it will reduce the quality if that is cheaper. If the quality of the equipment is below required before repairing, it will first increase the quality to required.
-* Maximal equipment: Only completely broken pieces will be repaired. The quality of the equipment will steadily increase over time, but it is capped by the Top1.
-
-Equipment will be bought from the world market, from any supplier.
-Equipment functions will always take place after the technology and research functions.
-
 ### Salary
 * Required salary: The salary will be set to let the skill match the required skill. 
 * Target salary: The salary will be set to the maximum allowed by the Top1. The function uses the manager qualification without bonuses.
@@ -76,3 +62,17 @@ Salary functions will always take place after the equipment functions.
 * Train city salary: When the subdivision is not in training, and the current salary is higher than the city average salary, it will set a new training schedule of 4 days.
 
 Training functions will always take place after the salary functions.
+
+### Equipment
+* Q2.00 equipment: Repairs only completely broken pieces (pieces can also be animals). The quality of the equipment used for the repair will always be Q2.00 from the cheapest source. If Q2.00 is not available, the subdivision will not be repaired.
+* Required equipment: Only completely broken pieces will be repaired. The quality of the equipment will always be above required, but it will reduce the quality if that is cheaper. If the quality of the equipment is below required before repairing, it will first increase the quality to required.
+* Maximal equipment: Only completely broken pieces will be repaired. The quality of the equipment will steadily increase over time, but it is capped by the Top1.
+
+Equipment will be bought from the world market, from any supplier.
+Equipment functions will always take place after the technology and research functions.
+
+### Technology
+* Introduce researched: When a new technology is researched and therefore the price of a higher level technology is $0.00 (excluding cost of introduction), the new technology will be introduced. This will not exceed the maximum technology level given by the current Top Manager.
+
+### Research
+* Continue research: (Step 1) If no project is currently running, one level higher than the last finished project will be started. (Step 3) The script will go through all possible factories that can be attached to the lab, looking for the highest load times efficiency. If the lab cannot find a factory with a efficiency and load higher than zero, it will give off a message and no factory will be set.
