@@ -11,7 +11,7 @@
 * 1x IP: Price will be set equal to the IP for the corresponding product
 * 30x IP: Price will be set equal to 30 times the IP for the corresponding product
 
-### Sale Policy
+### Policy
 * Not for sale: The policy will be always set to "Not for sale"
 * Any customer: The policy will be always set to "To any customer"
 * My company: The policy will be always set to "Only to my company"
