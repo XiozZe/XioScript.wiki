@@ -1,3 +1,22 @@
+## Function order
+
+In general, these are the order chains:
+
+* Technology and Research --> Equipment --> Salary --> Training
+* Price and Policy --> Retail supply --> Warehouse supply
+* Price, Policy, Technology and Equipment --> Production supply --> Warehouse supply
+* Production Price --> Production Holiday
+
+From these chains, you can conclude that:
+* All Equipment functions are finished before the Salary functions begin.
+* Warehouse supply functions will not begin before Production and Retail supply functions are finished.
+* Technology and Research functions do not have a requirement to start: they will begin immediately when the XioMaintenance is fired.
+
+
+
+
+## Functions
+
 ### TopManagerStats:
 * Green (target): shows stats with the top manager without bonuses.
 * Blue (maximum): shows stats with the top manager with bonuses.
