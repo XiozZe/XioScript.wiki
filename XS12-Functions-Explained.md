@@ -1,7 +1,7 @@
 ### TopManagerStats:
-* Green: shows stats not related to the top manager.
-* Blue: shows stats with the top manager without bonuses.
-* Red: shows stats with the top manager with bonuses.
+* Green (target): shows stats with the top manager without bonuses.
+* Blue (maximum): shows stats with the top manager with bonuses.
+* Red (overflow): shows stats with the top manager efficiency still 100%. Note that increasing the top1 will reduce the overflow value for top3 and the other way around.
 
 ### Price (Production and Warehouses)
 * Zero Price: Price will be always set to zero
@@ -24,15 +24,11 @@
 
 If one or more suppliers are missing, or too many suppliers (more than one for each good) are present, all supply will be set to zero and you will receive a warning.
 
-Production supply functions will always take place after the policy functions and the production price functions
-
 ### Supply (Retail)
 * Zero supply: The supply will be always set to zero
 * Sold: The supply will be set equal to the sold amount.
 * Sold++: The supply will be set equal to the sold amount, but when the stock is equal to the purchased amount (all stock was sold out last update) it will increase the supply order by 20%.
 * 3x stock: The supply will be set equal to four times the sold amount minus the stock, with an upper boundary of three times the sold amount.
-
-Retail supply functions will always take place after the policy functions and the production price functions
 
 ### Supply (Warehouse)
 * Zero supply: The supply will be always set to zero
@@ -42,16 +38,12 @@ Retail supply functions will always take place after the policy functions and th
 * 2x stock (world): The supply will be always set equal to three times the required amount minus the stock, with an upper boundary of two times the required amount, spread out over different suppliers: The supplier with the lowest Price / Quality ratio will be picked first, moving on to the second in the list when the demand exceeds the available amount. The script will dynamically contract different suppliers from the world market, searching for the lowest PQR. Suppliers with zero goods available and suppliers which aren't needed are removed. The minimum supply value is 1.
 * Maximum supply: The supply will be always set to 1.000.000.000.
 
-Warehouse Supply functions will always take place after the production and the retail supply functions.
-
 ### Salary
 * Required salary: The salary will be set to let the skill match the required skill. 
 * Target salary: The salary will be set to the maximum allowed by the Top1. The function uses the manager qualification without bonuses.
 * Maximum salary: The salary will be set to the maximum allowed by the Top1. The function uses the manager qualification with bonuses.
 
 For every salary function, the lower boundary of the salary is 0.8 * city salary, and the upper boundary 500 * city salary.
-
-Salary functions will always take place after the equipment functions.
 
 ### Holiday
 * Holiday: The holiday will always be turned on.
@@ -61,15 +53,12 @@ Salary functions will always take place after the equipment functions.
 * Always train: When the subdivision is not in training, it will set a new training schedule of 4 days.
 * Train city salary: When the subdivision is not in training, and the current salary is higher than the city average salary, it will set a new training schedule of 4 days.
 
-Training functions will always take place after the salary functions.
-
 ### Equipment
 * Q2.00 equipment: Repairs only completely broken pieces (pieces can also be animals). The quality of the equipment used for the repair will always be Q2.00 from the cheapest source. If Q2.00 is not available, the subdivision will not be repaired: it does not mix equipment with a quality lower than Q2.00 with a quality higher than Q2.00.
 * Required equipment: Only completely broken pieces will be repaired. The quality of the equipment will always be above required, but it will reduce the quality if that is cheaper. If the quality of the equipment is below required before repairing, it will first increase the quality to required. The algorithm used to find the supplier: of all suppliers, pick the supplier with the lowest price/quality. If repairing of a machine would lead to a lower quality than required, pick the supplier with the lowest price/quality but with a quality higher than required instead.
 * Maximal equipment: Only completely broken pieces will be repaired. The quality of the equipment will steadily increase over time, but it is capped by the Top1. The algorithm used to find the supplier: of all suppliers that have a quality higher than the current quality, it will pick the supplier with the lowest price/quality. If buying the equipment would push the quality over the limit determined by the Top1, it will buy equipment with a quality lower than the current equipment quality, with the lowest price/quality.
 
 Equipment will be bought from the world market, from any supplier.
-Equipment functions will always take place after the technology and research functions.
 
 ### Technology
 * Introduce researched: When a new technology is researched and therefore the price of a higher level technology is $0.00 (excluding cost of introduction), the new technology will be introduced. This will not exceed the maximum technology level given by the current Top Manager.
