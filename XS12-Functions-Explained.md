@@ -67,6 +67,7 @@ For every salary function, the lower boundary of the salary is 0.8 * city salary
 ### Holiday
 * Holiday: The holiday will always be turned on.
 * Working: The holiday will always be turned off.
+* Has stock: For Production subdivisions, holiday will be turn on if the stock of one or more goods is zero. For Retail subdivisions, holiday will be turn on if the stock of all goods is zero.
 
 ### Training
 * Always train: When the subdivision is not in training, it will set a new training schedule of 4 days.
