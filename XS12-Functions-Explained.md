@@ -29,7 +29,7 @@ From these chains, you can conclude that:
 * Profit Tax: Price will be set to the prime cost increased by the CTIE and the Profit Tax. The upper boundary for the price is 30x IP.
 * 1x IP: Price will be set equal to the IP for the corresponding product
 * 30x IP: Price will be set equal to 30 times the IP for the corresponding product
-* Market PQR: Price will be set based on the price of the world market: excluding all suppliers with a maximum order amount, the script will look for the lowest available Price / Quality Ratio. The price will be calculated using that PQR. The new price will not change more than 9%, to keep all the contracts.
+* Market PQR: Price will be set based on the price of the world market: excluding all suppliers with a maximum order amount, the script will look for the lowest available Price / Quality Ratio. The price will be calculated using that PQR. The new price will not change more than 9%, to keep all the contracts. The price cannot go under prime cost or go higher than 30x IP.
 
 ### Policy
 * Not for sale: The policy will be always set to "Not for sale"
