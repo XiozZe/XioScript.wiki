@@ -29,6 +29,7 @@ From these chains, you can conclude that:
 * Profit Tax: Price will be set to the prime cost increased by the CTIE and the Profit Tax. The upper boundary for the price is 30x IP.
 * 1x IP: Price will be set equal to the IP for the corresponding product
 * 30x IP: Price will be set equal to 30 times the IP for the corresponding product
+* Market PQR: Price will be set based on the price of the world market: excluding all suppliers with a maximum order amount, the script will look for the lowest available Price / Quality Ratio. The price will be calculated using that PQR. The new price will not change more than 9%, to keep all the contracts.
 
 ### Policy
 * Not for sale: The policy will be always set to "Not for sale"
@@ -72,16 +73,17 @@ For every salary function, the lower boundary of the salary is 0.8 * city salary
 ### Training
 * Always train: When the subdivision is not in training, it will set a new training schedule of 4 days.
 * Train city salary: When the subdivision is not in training, and the current salary is higher than the city average salary, it will set a new training schedule of 4 days.
+* 1 year training: When the subdivision is not in training, the difference between the current salary and the new salary after training will be compared to the training costs: if the costs of training can be earned back by the reduction of salary within one real year (365 days), the training will be set to 4 days.
 
 ### Equipment
 * Q2.00 equipment: Repairs only completely broken pieces (pieces can also be animals). The quality of the equipment used for the repair will always be Q2.00 from the cheapest source. If Q2.00 is not available, the subdivision will not be repaired: it does not mix equipment with a quality lower than Q2.00 with a quality higher than Q2.00.
 * Required equipment: Only completely broken pieces will be repaired. The quality of the equipment will always be above required, but it will reduce the quality if that is cheaper. If the quality of the equipment is below required before repairing, it will first increase the quality to required. The algorithm used to find the supplier: of all suppliers, pick the supplier with the lowest price/quality. If repairing of a machine would lead to a lower quality than required, pick the supplier with the lowest price/quality but with a quality higher than required instead.
 * Maximal equipment: Only completely broken pieces will be repaired. The quality of the equipment will steadily increase over time, but it is capped by the Top1. The algorithm used to find the supplier: of all suppliers that have a quality higher than the current quality, it will pick the supplier with the lowest price/quality. If buying the equipment would push the quality over the limit determined by the Top1, it will buy equipment with a quality lower than the current equipment quality, with the lowest price/quality.
 
-Equipment will be bought from the world market, from any supplier.
+Equipment will be bought from the world market.
 
 ### Technology
 * Introduce researched: When a new technology is researched and therefore the price of a higher level technology is $0.00 (excluding cost of introduction), the new technology will be introduced. This will not exceed the maximum technology level given by the current Top Manager.
 
 ### Research
-* Continue research: (Step 1) If no project is currently running, one level higher than the last finished project will be started. (Step 3) The script will go through all possible factories that can be attached to the lab, looking for the highest load times efficiency. If the lab cannot find a factory with a efficiency and load higher than zero, it will give off a message and no factory will be set.
+* Continue research: (Step 1) If no project is currently running, one level higher than the last finished project will be started. (Step 2) If no hypothesis is currently in study (progress is on 0%), the script will calculate the average completion time for each hypothesis and selects the quickest. (Step 3) The script will go through all possible factories that can be attached to the lab, looking for the highest load times efficiency. If the lab cannot find a factory with a efficiency and load higher than zero, it will give off a message and no factory will be set.
