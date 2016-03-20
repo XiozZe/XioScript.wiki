@@ -23,13 +23,23 @@ From these chains, you can conclude that:
 * Red (overflow): shows stats with the top manager efficiency still 100%. Note that increasing the top1 will reduce the overflow value for top3 and the other way around.
 
 ### Price (Production and Warehouses)
-* Zero: Price will be always set to zero
+* Zero: Price will be set to zero.
 * Prime Cost: Price will be set equal to the prime cost.
 * CTIE: Price will be set to the prime cost increased by the CTIE. The upper boundary for the price is 30x IP.
 * Profit Tax: Price will be set to the prime cost increased by the CTIE and the Profit Tax. The upper boundary for the price is 30x IP.
 * 1x IP: Price will be set equal to the IP for the corresponding product
 * 30x IP: Price will be set equal to 30 times the IP for the corresponding product
-* PQR: Price will be set based on the price of the world market: excluding all suppliers with a maximum order amount, the script will look for the lowest available Price / Quality Ratio. The price will be calculated using that PQR. The new price will not change more than 9%, to keep all the contracts. The price cannot go under prime cost or go higher than 30x IP.
+* PQR: Price will be set based on the price of the world market: the script will look for the lowest available Price / Quality Ratio. Suppliers with a total ordered amount that exceeds the supplier's maximum order amount by three times will be excluded. The price will be calculated using that PQR. The new price will not change more than 9%, to keep all the contracts. The price cannot go under prime cost or go higher than 30x IP.
+
+### Price (Retail)
+* Zero: Price will be set to zero.
+* Purch xN: Price will be set to the purchasing price times N.
+* Market 5%: Price will be increased by 3% if the market share is above 6%, and decreased if below 4%. 
+* Market 10%: Price will be increased by 3% if the market share is above 12%, and decreased if below 8%.
+* Turnover: The script compares the price and turnover of yesterday with the day before yesterday. If an increase in price led to a higher turnover, the price will be increased by 3%. If an increase in price led to a lower turnover, the price will be decreased by 3%. If an decrease in price led to a higher turnover, the price will be decreased by 3%. If an decrease in price led to a lower turnover, the price will be increased by 3%. 
+* Stock: Price will be increased by 3% if the all the stock was sold out last update, and decreased if not.
+
+If for the options Market, Turnover and Stock no price of yesterday was found, the price will be set to the purchasing price times 1.5. The price of these options cannot fall below 1.1 times the purchasing price.
 
 ### Policy
 * No sale: The policy will be always set to "Not for sale"
@@ -50,6 +60,9 @@ If one or more suppliers are missing, or too many suppliers (more than one for e
 * Sold++: The supply will be set equal to the sold amount, but when the stock is equal to the purchased amount (all stock was sold out last update) it will increase the supply order by 20%.
 * 3x Stock: The supply will be set equal to four times the sold amount minus the stock, with an upper boundary of three times the sold amount.
 * Market N%: The supply will be set equal to N% of the total market volume for that particular product in that city.
+* Fill N%: The supply will be set equal to N% of the total market volume for that particular product in that city minus the current stock.
+
+The options "Sold", "Sold++" and "3x Stock" can also be found with an extra " 1%". That means the supply will always be filled to at least 1% of the total market volume for that particular product in that city.
 
 ### Supply (Warehouse)
 * Zero: The supply will be always set to zero
