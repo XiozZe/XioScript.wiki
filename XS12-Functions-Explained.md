@@ -17,35 +17,57 @@ From these chains, you can conclude that:
 
 ## Functions
 
+Note: if Option #1 is set to "-", none of the Options will fire.
+
 ### TopManagerStats:
 * Green (target): shows stats with the top manager without bonuses.
 * Blue (maximum): shows stats with the top manager with bonuses.
 * Red (overflow): shows stats with the top manager efficiency still 100%. Note that increasing the top1 will reduce the overflow value for top3 and the other way around.
 
 ### Price (Production and Warehouses)
+
+Option #1:
 * Zero: Price will be set to zero.
+* $0.01: Price will be set to $0.01.
 * Prime Cost: Price will be set equal to the prime cost.
 * CTIE: Price will be set to the prime cost increased by the CTIE. The upper boundary for the price is 30x IP.
 * Profit Tax: Price will be set to the prime cost increased by the CTIE and the Profit Tax. The upper boundary for the price is 30x IP.
-* 1x IP: Price will be set equal to the IP for the corresponding product
-* 30x IP: Price will be set equal to 30 times the IP for the corresponding product
+* 1x IP: Price will be set equal to the IP for the corresponding product.
+* 30x IP: Price will be set equal to 30 times the IP for the corresponding product.
 * PQR: Price will be set based on the price of the world market: the script will look for the lowest available Price / Quality Ratio. Suppliers with a total ordered amount that exceeds the supplier's maximum order amount by three times will be excluded. The price will be calculated using that PQR. The new price will not change more than 9%, to keep all the contracts. The price cannot go under prime cost or go higher than 30x IP.
 
+Option #2 (Production only):
+* Stock: The script uses the values under the "In stock"-column only.
+* Output: The script uses the values under the "Output"-column only.
+
 ### Price (Retail)
+
+Option #1:
 * Zero: Price will be set to zero.
-* Purch xN: Price will be set to the purchasing price times N.
-* Market 5%: Price will be increased by 3% if the market share is above 6%, and decreased if below 4%. 
-* Market 10%: Price will be increased by 3% if the market share is above 12%, and decreased if below 8%.
+* Market 10%: Price will be increased by 3% if the market share is above 12%, and decreased by 3% if below 8%.
 * Turnover: The script compares the price and turnover of yesterday with the day before yesterday. If an increase in price led to a higher turnover, the price will be increased by 3%. If an increase in price led to a lower turnover, the price will be decreased by 3%. If an decrease in price led to a higher turnover, the price will be decreased by 3%. If an decrease in price led to a lower turnover, the price will be increased by 3%. 
 * Stock: Price will be increased by 3% if the all the stock was sold out last update, and decreased if not.
+* Local: Price will be set to the price of the local suppliers times your quality / local suppliers quality.
+* City: Price will be set to the price of the city average times your quality / city average quality.
 
-If for the options Market, Turnover and Stock no price of yesterday was found, the price will be set to the purchasing price times 1.5. The price of these options cannot fall below 1.1 times the purchasing price.
+Option #2:
+* P x0.0: No minimum price.
+* P x1.0: The price set with Option #1 cannot be lower than 1.0 times the purchase price.
+* P x1.1: The price set with Option #1 cannot be lower than 1.1 times the purchase price.
+* P x1.4: The price set with Option #1 cannot be lower than 1.4 times the purchase price.
+* P x2.0: The price set with Option #1 cannot be lower than 2.0 times the purchase price. 
 
 ### Policy
-* No sale: The policy will be always set to "Not for sale"
-* Any: The policy will be always set to "To any customer"
-* Company: The policy will be always set to "Only to my company"
-* Corp.: The policy will be always set to "Only to members of the corporation"
+
+Option #1:
+* No sale: The policy will be set to "Not for sale"
+* Any: The policy will be set to "To any customer"
+* Company: The policy will be set to "Only to my company"
+* Corp.: The policy will be set to "Only to members of the corporation"
+
+Option #2:
+* All: The policy of all products will be changed to the value determined by Option #1.
+* Output: The policy of products that had an output last update will be changed to the value determined by Option #1, all products with no output will be set to "Not for sale".
 
 ### Supply (Production and Service)
 * Zero: The supply will be always set to zero
@@ -55,14 +77,27 @@ If for the options Market, Turnover and Stock no price of yesterday was found, t
 If one or more suppliers are missing, or too many suppliers (more than one for each good) are present, all supply will be set to zero and you will receive a warning.
 
 ### Supply (Retail)
+
+Option #1:
 * Zero: The supply will be always set to zero
 * Sold: The supply will be set equal to the sold amount.
-* Sold++: The supply will be set equal to the sold amount, but when the stock is equal to the purchased amount (all stock was sold out last update) it will increase the supply order by 20%.
-* 3x Stock: The supply will be set equal to four times the sold amount minus the stock, with an upper boundary of three times the sold amount.
-* Market N%: The supply will be set equal to N% of the total market volume for that particular product in that city.
-* Fill N%: The supply will be set equal to N% of the total market volume for that particular product in that city minus the current stock.
+* Amplifier: The supply will be set equal to the sold amount, but when the stock is equal to the purchased amount (all stock was sold out last update) it will increase the supply order by 25%.
+* 2x Stock: The supply will be set equal to three times the sold amount minus the stock, with an upper boundary of two times the sold amount.
 
-The options "Sold", "Sold++" and "3x Stock" can also be found with an extra " 1%". That means the supply will always be filled to at least 1% of the total market volume for that particular product in that city.
+Option #2:
+* None: No changes.
+* One: The supply set with Option #1 cannot go below 1 minus the goods not sold last update.
+* $1 000: The supply set with Option #1 cannot go below ($1,000 / purchase price) minus the goods not sold last update.
+* $1 000 000: The supply set with Option #1 cannot go below ($1,000,000 / purchase price) minus the goods not sold last update.
+* Market 1%: The supply set with Option #1 cannot go below 1% of the total market volume for that particular product minus the goods not sold last update.
+* Market 5%: The supply set with Option #1 cannot go below 5% of the total market volume for that particular product minus the goods not sold last update.
+* Market 10%: The supply set with Option #1 cannot go below 10% of the total market volume for that particular product minus the goods not sold last update.
+
+Option #3:
+* Any Q: No changes.
+* Local Q: If the quality of your supplier is below the quality of the local supplier, the supply will be set to zero.
+* City Q: If the quality of your supplier is below the city average quality, the supply will be set to zero.
+
 
 ### Supply (Warehouse)
 * Zero: The supply will be always set to zero
@@ -108,11 +143,12 @@ Equipment will be bought from the world market.
 * Researched: When a new technology is researched and therefore the price of a higher level technology is $0.00 (excluding cost of introduction), the new technology will be introduced. This will not exceed the maximum technology level given by the current Top Manager.
 
 ### Research
-* Continue: (Step 1) If no project is currently running, one level higher than the last finished project will be started. (Step 2) If no hypothesis is currently in study (progress is on 0%), the script will calculate the average completion time for each hypothesis and selects the quickest. (Step 3) The script will go through all possible factories that can be attached to the lab, looking for the highest load times efficiency. If the lab cannot find a factory with a efficiency and load higher than zero, it will give off a message and no factory will be set.
+* Continue: (Step 1) If no project is currently running, one level higher than the last finished project will be started, as long as the level does not exceed the maximum technology level allowed by the top manager. (Step 2) If no hypothesis is currently in study (progress is on 0%), the script will calculate the average completion time for each hypothesis and selects the quickest. (Step 3) The script will go through all possible factories that can be attached to the lab, looking for the highest load times efficiency. If the lab cannot find a factory with a efficiency and load higher than zero, it will give off a message and no factory will be set.
 
 ### Solar
 * Always: The subdivision will always buy solar panels if no booster on that spot is active.
 * Profitable: The subdivision will always buy solar panels if the expected savings of energy costs surpasses the costs of the solar panel.
 
 ### Size
-* Full%: The warehouse will always keep the percentage full between the 20% and the 200%. If the percentage full exceeds the 200%, the script will increase the size of the warehouse. If the percentage full is lower than 20%, the warehouse will decrease in size.
+* Packed: The warehouse will always keep the percentage full between the 13.8% and the 69.5%. If the percentage full exceeds the 69.5%, the script will increase the size of the warehouse. If the percentage full is lower than 13.8%, the warehouse will decrease in size.
+* Full: The warehouse will always keep the percentage full between the 20% and the 200%. If the percentage full exceeds the 200%, the script will increase the size of the warehouse. If the percentage full is lower than 20%, the warehouse will decrease in size.
