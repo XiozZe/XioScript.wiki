@@ -72,7 +72,7 @@ Option #2:
 ### Supply (Production and Service)
 * Zero: The supply will be always set to zero
 * Required: For production buildings, the supply will be always set equal to the required amount. For service buildings, the supply will be set equal to the maximum consumption.
-* 3x Stock: For production buildings, the supply will be set equal to three times the required amount minus the stock, with an upper boundary of two times the required amount.  For service buildings, the supply will be set equal to three times the maximum consumption minus the stock, with an upper boundary of two times the maximum consumption. 
+* 3x Stock: For production buildings, the supply will be set equal to three times the required amount minus the stock, with an upper boundary of two times the required amount.  For service buildings, the supply will be set equal to three times the **maximum** consumption minus the stock, with an upper boundary of two times the maximum consumption. 
 
 If one or more suppliers are missing, or too many suppliers (more than one for each good) are present, all supply will be set to zero and you will receive a warning.
 
