@@ -40,12 +40,17 @@ Option #2 (Production only):
 * Stock: The script uses the values under the "In stock"-column only.
 * Output: The script uses the values under the "Output"-column only.
 
+Option #3:
+* Keep: If there is no prime cost (no goods in stock), do not change the price.
+* Reject: If there is no prime cost (no goods in stock), still change the price.
+
 ### Price (Retail)
 
 Option #1:
 * Zero: Price will be set to zero.
 * Market 10%: Price will be increased by 3% if the market share is above 12%, and decreased by 3% if below 8%.
-* Turnover: The script compares the price and turnover of yesterday with the day before yesterday. If an increase in price led to a higher turnover, the price will be increased by 3%. If an increase in price led to a lower turnover, the price will be decreased by 3%. If an decrease in price led to a higher turnover, the price will be decreased by 3%. If an decrease in price led to a lower turnover, the price will be increased by 3%. 
+* Sales: The script compares the price and sales of yesterday with the day before yesterday. If an increase in price led to higher sales, the price will be increased by 3%. If an increase in price led to lower sales, the price will be decreased by 3%. If an decrease in price led to higher sales, the price will be decreased by 3%. If an decrease in price led to lower sales, the price will be increased by 3%. 
+* Turnover: The same as Sales, except that it takes turnover (sales times price) in account, instead of sales.
 * Stock: Price will be increased by 3% if the all the stock was sold out last update, and decreased if not.
 * Local: Price will be set to the price of the local suppliers times your quality / local suppliers quality.
 * City: Price will be set to the price of the city average times your quality / city average quality.
@@ -72,7 +77,7 @@ Option #2:
 ### Supply (Production and Service)
 * Zero: The supply will be always set to zero
 * Required: For production buildings, the supply will be always set equal to the required amount. For service buildings, the supply will be set equal to the maximum consumption.
-* 3x Stock: For production buildings, the supply will be set equal to three times the required amount minus the stock, with an upper boundary of two times the required amount.  For service buildings, the supply will be set equal to three times the **maximum** consumption minus the stock, with an upper boundary of two times the maximum consumption. 
+* Stock: For production buildings, the supply will be set equal to three times the required amount minus the stock, with an upper boundary of two times the required amount.  For service buildings, the supply will be set equal to three times the **maximum** consumption minus the stock, with an upper boundary of two times the maximum consumption. 
 
 If one or more suppliers are missing, or too many suppliers (more than one for each good) are present, all supply will be set to zero and you will receive a warning.
 
@@ -80,9 +85,11 @@ If one or more suppliers are missing, or too many suppliers (more than one for e
 
 Option #1:
 * Zero: The supply will be always set to zero
-* Sold: The supply will be set equal to the sold amount.
+* Sold: The supply will be set equal to the sold amount.\
+* Stock: The supply will be set equal to three times the sold amount minus the stock, with an upper boundary of two times the sold amount.
 * Amplifier: The supply will be set equal to the sold amount, but when the stock is equal to the purchased amount (all stock was sold out last update) it will increase the supply order by 25%.
-* 2x Stock: The supply will be set equal to three times the sold amount minus the stock, with an upper boundary of two times the sold amount.
+* Enhance: The supply will be set equal to the sold amount, plus 20% if the sold volume exceeds half of the current stock, and minus 20% otherwise.
+
 
 Option #2:
 * None: No changes.
@@ -100,12 +107,27 @@ Option #3:
 
 
 ### Supply (Warehouse)
-* Zero: The supply will be always set to zero
-* Required: The supply will be always set equal to the required amount, spread out over different suppliers: The supplier with the lowest Price / Quality ratio will be picked first, moving on to the second in the list when the demand exceeds the available amount.
-* Required (W): The supply will be always set equal to the required amount, spread out over different suppliers: The supplier with the lowest PQR (Price / Quality Ratio) will be picked first, moving on to the second in the list when the demand exceeds the available amount. The script will dynamically contract different suppliers from the world market, searching for the lowest PQR. Suppliers with zero goods available and suppliers which aren't needed are removed. The minimum supply value is 1.
-* 2x Stock: The supply will be always set equal to three times the required amount minus the stock, with an upper boundary of two times the required amount, spread out over different suppliers: The supplier with the lowest Price / Quality ratio will be picked first, moving on to the second in the list when the demand exceeds the available amount.
-* 2x Stock (W): The supply will be always set equal to three times the required amount minus the stock, with an upper boundary of two times the required amount, spread out over different suppliers: The supplier with the lowest Price / Quality ratio will be picked first, moving on to the second in the list when the demand exceeds the available amount. The script will dynamically contract different suppliers from the world market, searching for the lowest PQR. Suppliers with zero goods available and suppliers which aren't needed are removed. The minimum supply value is 1.
-* Maximum: The supply will be always set to 1.000.000.000.
+
+Option #1:
+* Zero: The supply will be set to zero
+* Required: The supply will be set equal to the required amount.
+* Stock: The supply will be always set equal to three times the required amount minus the stock, with an upper boundary of two times the required amount.
+* Enhance: The supply will be set equal to the required amount, plus 20% if the required amount exceeds half of the current stock, and minus 20% otherwise.
+* Nuance: The supply will be set equal to the square root of the required amount divided by the stock, with an upper boundary of two times the required amount.
+* Maximum: The supply will be set to 1.000.000.000 for every supplier.
+
+The supply will be spread out over different suppliers: The supplier with the lowest Price / Quality ratio will be picked first, moving on to the second in the PQR list when the demand exceeds the available amount.
+
+Option #2:
+* None: No additional suppliers will be set or removed.
+* Mine: The script will dynamically contract different suppliers from the world market, searching for the lowest PQR. Only contracts from subdivisions that are yours are considered.
+* All: The script will dynamically contract different suppliers from the world market, searching for the lowest PQR. Contracts can come from any subdivisions available on the world market.
+* Other: The script will dynamically contract different suppliers from the world market, searching for the lowest PQR. Only contracts from subdivisions that are not yours are considered.
+
+Option #3:
+* Remove: If the script does not require supply from a certain supplier, it will remove the supplier from the list.
+* Zeros: If the script does not require supply from a certain supplier, it will set the supply for that supplier to zero.
+* Ones: If the script does not require supply from a certain supplier, it will set the supply for that supplier to one.
 
 ### Ads
 * Zero: The advertisement campaign will be stopped.
@@ -131,13 +153,19 @@ For every salary function, the lower boundary of the salary is 0.8 * city salary
 * 1 Year: When the subdivision is not in training, the difference between the current salary and the new salary after training will be compared to the training costs: if the costs of training can be earned back by the reduction of salary within one real year (365 days), the training will be set to 4 days.
 
 ### Equipment
-* Q2.00: Repairs only completely broken pieces (pieces can also be animals). The quality of the equipment used for the repair will always be Q2.00 from the cheapest source. If Q2.00 is not available, the subdivision will not be repaired: it does not mix equipment with a quality lower than Q2.00 with a quality higher than Q2.00.
-* Required: Only completely broken pieces will be repaired. The quality of the equipment will always be above required, but it will reduce the quality if that is cheaper. If the quality of the equipment is below required before repairing, it will first increase the quality to required. The algorithm used to find the supplier: of all suppliers, pick the supplier with the lowest price/quality. If repairing of a machine would lead to a lower quality than required, pick the supplier with the lowest price/quality but with a quality higher than required instead.
-* Required+: Same as Required, except that it will also repair broken pieces (red pieces).
-* Maximal: Only completely broken pieces will be repaired. The quality of the equipment will steadily increase over time, but it is capped by the Top1. The algorithm used to find the supplier: of all suppliers that have a quality higher than the current quality, it will pick the supplier with the lowest price/quality. If buying the equipment would push the quality over the limit determined by the Top1, it will buy equipment with a quality lower than the current equipment quality, with the lowest price/quality.
-* Maximal+: Same as Maximal, except that it will also repair broken pieces (red pieces).
 
-Equipment will be bought from the world market.
+Option #1:
+* Required: The quality of the equipment will always be kept above required, but it will reduce the quality if that is cheaper. If the quality of the equipment is below required before repairing, it will first increase the quality to required. The algorithm used to find the supplier: of all suppliers, pick the supplier with the lowest price/quality. If repairing of a machine would lead to a lower quality than required, pick the supplier with the lowest price/quality but with a quality higher than required instead.
+* Maximal: The quality of the equipment will steadily increase over time, but it is capped by the Top1. The algorithm used to find the supplier: of all suppliers that have a quality higher than the current quality, it will pick the supplier with the lowest price/quality. If buying the equipment would push the quality over the limit determined by the Top1, it will buy equipment with a quality lower than the current equipment quality, with the lowest price/quality.
+* Q2.00: The quality of the equipment used for the repair will always be Q2.00 from the cheapest source. If Q2.00 is not available, the subdivision will not be repaired: it does not mix equipment with a quality lower than Q2.00 with a quality higher than Q2.00.
+
+Equipment will be bought from the world market, not distinguishing between supply of your own company or supply of others.
+
+Option #2:
+* Black: Only the black, completely damaged parts will be repaired.
+* Full: All damaged parts will be repaired.
+* Perc: One piece of equipment will be repaired if the percentage of wear and tear is higher than 1%.
+
 
 ### Technology
 * Researched: When a new technology is researched and therefore the price of a higher level technology is $0.00 (excluding cost of introduction), the new technology will be introduced. This will not exceed the maximum technology level given by the current Top Manager.
