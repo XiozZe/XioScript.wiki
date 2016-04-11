@@ -125,9 +125,10 @@ Option #2:
 * Other: The script will dynamically contract different suppliers from the world market, searching for the lowest PQR. Only contracts from subdivisions that are not yours are considered.
 
 Option #3:
-* Remove: If the script does not require supply from a certain supplier, it will remove the supplier from the list.
+* Remove: If the script does not require supply from a certain supplier, it will remove the supplier from the list. This is only the case if Option #2 is set to "Mine", "All" or "Other".
 * Zeros: If the script does not require supply from a certain supplier, it will set the supply for that supplier to zero.
 * Ones: If the script does not require supply from a certain supplier, it will set the supply for that supplier to one.
+
 
 ### Ads
 * Zero: The advertisement campaign will be stopped.
